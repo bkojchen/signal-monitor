@@ -299,6 +299,7 @@ date,signal,value
 2026-12-01,ai_basket_drawdown,-22.32
 2026-12-02,ai_basket_drawdown,-18.12
 2026-12-03,ai_basket_drawdown,-19.23
+2026-12-04,ai_basket_drawdown,-23.4
 2016-09-30,capex_growth_ttm,17.0
 2016-12-31,capex_growth_ttm,34.0
 2017-03-31,capex_growth_ttm,27.8
@@ -434,6 +435,7 @@ date,signal,value
 2026-12-01,capex_to_ocf,90.9
 2026-12-02,capex_to_ocf,90.9
 2026-12-03,capex_to_ocf,90.9
+2026-12-04,capex_to_ocf,90.9
 2025-11-04,equity_vol,19.0
 2025-11-05,equity_vol,18.01
 2025-11-06,equity_vol,19.5
@@ -740,6 +742,7 @@ date,signal,value
 2026-12-01,equity_vol,23.81
 2026-12-02,equity_vol,21.96
 2026-12-03,equity_vol,18.38
+2026-12-04,equity_vol,18.46
 2026-08-29,gpu_rent_h100,2.35
 2026-08-31,gpu_rent_h100,2.35
 2026-09-01,gpu_rent_h100,2.35
@@ -836,6 +839,7 @@ date,signal,value
 2026-12-01,gpu_rent_h100,2.35
 2026-12-02,gpu_rent_h100,2.35
 2026-12-03,gpu_rent_h100,2.35
+2026-12-04,gpu_rent_h100,2.35
 2025-11-04,hy_spread,3.13
 2025-11-05,hy_spread,3.05
 2025-11-06,hy_spread,3.13
@@ -1146,6 +1150,7 @@ date,signal,value
 2026-12-01,hy_spread,3.68
 2026-12-02,hy_spread,3.6
 2026-12-03,hy_spread,3.51
+2026-12-04,hy_spread,3.48
 2025-11-04,ig_spread,0.83
 2025-11-05,ig_spread,0.81
 2025-11-06,ig_spread,0.82
@@ -1456,6 +1461,7 @@ date,signal,value
 2026-12-01,ig_spread,0.97
 2026-12-02,ig_spread,0.96
 2026-12-03,ig_spread,0.95
+2026-12-04,ig_spread,0.93
 2026-08-31,index_concentration,40.0
 2026-09-01,index_concentration,40.0
 2026-09-02,index_concentration,40.0
@@ -1551,6 +1557,7 @@ date,signal,value
 2026-12-01,index_concentration,40.0
 2026-12-02,index_concentration,40.0
 2026-12-03,index_concentration,40.0
+2026-12-04,index_concentration,40.0
 2026-08-31,openai_step_up,1.23
 2026-09-01,openai_step_up,1.23
 2026-09-02,openai_step_up,1.23
@@ -1646,6 +1653,7 @@ date,signal,value
 2026-12-01,openai_step_up,1.23
 2026-12-02,openai_step_up,1.23
 2026-12-03,openai_step_up,1.23
+2026-12-04,openai_step_up,1.23
 2025-11-04,yield_curve,0.52
 2025-11-05,yield_curve,0.54
 2025-11-06,yield_curve,0.54
@@ -1946,3 +1954,4 @@ date,signal,value
 2026-12-01,yield_curve,0.19
 2026-12-02,yield_curve,0.19
 2026-12-03,yield_curve,0.21
+2026-12-04,yield_curve,0.22
